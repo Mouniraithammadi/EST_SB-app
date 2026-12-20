@@ -24,3 +24,11 @@ The Java sources are in [the app package](app/src/main/java/com/project/est_sb/)
 | `DataBaseHLPR.java` | SQLite tables and operations for groups, students, and dated status records |
 
 Use synthetic records while testing schema changes. Clearing the app's storage removes the local database.
+
+## Check group isolation
+
+If two groups share a student name, mark the student present in only one group and inspect both tables. This checks that the saved status follows the group and student identifiers, even when the labels look identical.
+
+---
+
+**Topics** · [android](https://github.com/topics/android) · [java](https://github.com/topics/java) · [sqlite](https://github.com/topics/sqlite) · [attendance-management](https://github.com/topics/attendance-management)
